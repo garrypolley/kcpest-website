@@ -1,6 +1,6 @@
 ---
 title: "3 Dangers of Finding Carpenter Ants in Your Home"
-description: "Finding evidence of pests in your home can be alarming, but some unwanted visitors are more worrisome than others. Carpenter ants eat and chew through wood, leaving behin..."
+description: "Why carpenter ants in a home can damage wood and why the signs should not be ignored."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/3-dangers-of-finding-carpenter-ants-in-your-home.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "Just say No to Bugs"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "Kansas City weather, seasons, and common pests such as brown recluse spiders and subterranean termites."
 pubDate: 2024-03-14
 author: "KC Pest Experts"
 coverImage: "/images/blog/just-say-no-to-bugs.jpg"

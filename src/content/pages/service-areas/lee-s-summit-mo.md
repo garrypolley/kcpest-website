@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Lee's Summit, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Lee's Summit, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Lee's Summit, Missouri, in Jackson and Cass counties, from KC Pest Experts."
 previewImage: "/images/cities/lee-s-summit-mo.jpg"
-previewAlt: "Lee's Summit, MO city landmark photo"
+previewAlt: "White church with a red door, bell tower, and American flag in Lee's Summit, Missouri"
 isLocation: true
 city: "Lee's Summit"
 state: "MO"
@@ -10,27 +10,24 @@ population: 103000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Lee's Summit, MO** with response-focused scheduling and practical treatment planning.
+**Lee's Summit, Missouri**, is a Kansas City suburb about 20 miles southeast of Kansas City. It lies in Jackson and Cass counties. KC Pest Experts serves Lee's Summit from Olathe, Kansas.
 
-Suburban yards, landscaping, and seasonal weather shifts commonly drive ants, spiders, mosquitoes, ticks, and occasional rodent activity.
+Lee's Summit borders Kansas City to the west and northwest. Independence is to the north. Lake Winnebago and Cass County land outside city limits are to the south.
 
-For Lee's Summit, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Lee's Summit service links
 
-## Common service priorities in Lee's Summit
+Lake and dock properties can read the page on [pest control for boat docks](/pest-and-wildlife-services/boat-dock-pest-control/). Other requests can start with [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) or [wildlife control](/pest-and-wildlife-services/wildlife-control-services/).
 
-- General pest control for common household invaders
-- Mosquito and tick treatment for outdoor spaces
-- Rodent prevention around garages and foundations
-- Ongoing plan support for seasonal pest cycles
+## Nearby city pages
 
-## Services most requested in Lee's Summit
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
+- [Independence, MO](/service-areas/independence-mo/)
+- [Blue Springs, MO](/service-areas/blue-springs-mo/)
+- [Raymore, MO](/service-areas/raymore-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Lee's Summit
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

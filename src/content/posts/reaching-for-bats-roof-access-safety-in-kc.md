@@ -4,11 +4,10 @@ description: "Working with bats on your roof presents unique challenges. Access 
 pubDate: 2026-08-13
 author: "KC Pest Experts"
 seriesTopicId: "2026-W33-news-tied-kansas-city-midwest-series-on-bat-excl"
-seriesHubSlug: "series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc"
+seriesHubSlug: "bat-exclusion-in-the-kc-metro-schools-and-your-home"
 seriesPart: 2
 seriesTitle: "Bat Exclusion Complexity in the Midwest"
 ---
-## Reaching for Bats: Roof Access & Safety in KC
 
 Bats are frequently found in older buildings, and their tendency to utilize tiny entry points at roof lines – vents, chimneys, and soffits – makes exclusion a complex undertaking. While professional bat exclusion focuses on humane removal and long-term prevention, the physical challenges of working at height significantly impact the process. This sub-article focuses on the specific safety considerations and access strategies required when dealing with bat roosts on residential and commercial roofs in the Kansas City area.
 
@@ -36,20 +35,4 @@ Beyond the physical challenges, bat roosts can present additional hazards:
 
 ### Next Steps
 
-If you suspect bat activity on your roof, it's crucial to engage a qualified wildlife control professional. KC Pest Experts ([Wildlife Control Services](/pest-and-wildlife-services/wildlife-control-services)) has the experience and equipment to safely and effectively exclude bats from your property. We can also assist with post-exclusion cleanup and sealing to prevent re-entry. Don’t take chances – contact us today for a consultation. [request service](/pest-control-service#request-form)
-
----
-
-<!-- kcpest-series-footer:begin -->
-## This week’s series
-
-This piece is part of our series **Bat Exclusion Complexity in the Midwest**. Start with the [series overview](/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc).
-
-**Articles in this series:**
-
-- [Bat Exclusion in the KC Metro: Schools & Your Home](/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc)
-- [Tiny Entry Points: Where Bats Find Their Way](/pest-control-blog/tiny-entry-points-where-bats-find-their-way)
-- Reaching for Bats: Roof Access & Safety in KC *(this article)*
-- [Humane Exclusion & Post-Exclusion Cleanup: Bat Removal Strategies](/pest-control-blog/humane-exclusion-post-exclusion-cleanup-bat-removal-strategies)
-
-<!-- kcpest-series-footer:end -->
+If you suspect bat activity on your roof, it's crucial to engage a qualified wildlife control professional. KC Pest Experts ([Wildlife Control Services](/pest-and-wildlife-services/wildlife-control-services/)) has the experience and equipment to safely and effectively exclude bats from your property. We can also assist with post-exclusion cleanup and sealing to prevent re-entry. Don’t take chances – contact us today for a consultation. [request service](/pest-control-service/#request-form)

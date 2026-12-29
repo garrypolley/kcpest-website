@@ -4,13 +4,12 @@ description: "Discover the ant species thriving in the Kansas City metro this sp
 pubDate: 2026-04-18
 author: "KC Pest Experts"
 seriesTopicId: "2026-W16-create-an-article-about-why-starting-pest-contro"
-seriesHubSlug: "series-overview-2026-w16-create-an-article-about-why-starting-pest-contr"
+seriesHubSlug: "springs-advantage-protecting-your-home-now"
 seriesPart: 1
-seriesTitle: "Create an article about why starting pest control treatment right now in the spring is necessary and better than waiting until later in the summer"
+seriesTitle: "Spring pest prevention"
 ---
-## Kansas Ants: Spring Scouting – A Targeted Approach
 
-Spring in the Kansas City metro – characterized by warmer temperatures and increased rainfall – triggers a surge in ant activity. Several species are particularly active now, including pavement ants ( *Tetramisia spp.*), carpenter ants (*Camponotus pennsylvanicus*), and odorous house ants (*Tapinoma sessile*). Understanding their specific behaviors during this period is crucial for effective pest control.
+Spring in the Kansas City metro – characterized by warmer temperatures and increased rainfall – triggers a surge in ant activity. Several species are particularly active now, including pavement ants ( *Tetramorium spp.*), carpenter ants (*Camponotus pennsylvanicus*), and odorous house ants (*Tapinoma sessile*). Understanding their specific behaviors during this period is crucial for effective pest control.
 
 ### Identifying Key Ant Species
 
@@ -29,24 +28,8 @@ Ants are actively scouting for new food sources and nesting sites in the spring.
 
 Waiting until summer to address ant infestations significantly increases the challenge. By then, colonies will be larger, more established, and more resistant to treatments. A proactive spring approach is significantly more effective and cost-effective in the long run. 
 
-[series overview](/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr)
-
 ## Resources for More Information
 *   **CDC - Pest Control:** [https://www.cdc.gov/nceh/ehs/pestcontrol/](https://www.cdc.gov/nceh/ehs/pestcontrol/)
 *   **EPA - Ant Baiting:** [https://www.epa.gov/pested/ant-baiting-fact-sheet](https://www.epa.gov/pested/ant-baiting-fact-sheet)
 *   **USDA - Carpenter Ants:** [https://www.fs.usda.gov/research/treesearch/file/1178753](https://www.fs.usda.gov/research/treesearch/file/1178753)
 *   **Kansas State University Extension - Pest Management:** [https://ksre.ksu.edu/extension/pests/](https://ksre.ksu.edu/extension/pests/)
-
----
-
-## This week’s series
-
-This piece is part of our series **Create an article about why starting pest control treatment right now in the spring is necessary and better than waiting until later in the summer**. Start with the [series overview](/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr).
-
-**Articles in this series:**
-
-- [Spring's Advantage: Protecting Your Home Now](/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr)
-- Kansas Ants: Spring Scouting – A Targeted Approach *(this article)*
-- [Spring Rodent Nesting: Proactive Protection in Kansas City](/pest-control-blog/spring-rodent-nesting-proactive-protection-in-kansas-city)
-- [Spring Termite Threats: Proactive Protection in Kansas City](/pest-control-blog/spring-termite-threats-proactive-protection-in-kansas-city)
-

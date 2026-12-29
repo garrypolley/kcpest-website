@@ -2,7 +2,7 @@
 title: "Rodent Pest Control | Kansas City, MO | KC Pest Experts"
 description: "Rodent pest control services for mice and rats in the Kansas City metro area, with inspection, treatment, and prevention planning."
 previewImage: "/images/services/rodent.webp"
-previewAlt: "Rodent control service preview"
+previewAlt: "Cartoon mouse holding a piece of cheese"
 navLabel: "Rodent Control"
 isService: true
 order: 50
@@ -25,3 +25,5 @@ According to CDC guidance, rodent urine and droppings can spread illnesses inclu
 - Gnaw marks on wiring, wood, or stored items
 
 If you notice these signs, request service promptly.
+
+If rodents have been in an attic or crawlspace, see [attic disinfectant and insulation cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/). Wildlife in the same spaces is covered on [wildlife control](/pest-and-wildlife-services/wildlife-control-services/).

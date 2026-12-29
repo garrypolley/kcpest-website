@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Lenexa, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Lenexa, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Lenexa, Johnson County, Kansas, from KC Pest Experts in Olathe."
 previewImage: "/images/cities/lenexa-ks.jpg"
-previewAlt: "Official Lenexa, KS municipal image"
+previewAlt: "Crowd seated on benches in front of a round modern building in Lenexa, Kansas"
 isLocation: true
 city: "Lenexa"
 state: "KS"
@@ -10,27 +10,23 @@ population: 58158
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Lenexa, KS** with response-focused scheduling and practical treatment planning.
+**Lenexa, Kansas**, is a Johnson County city in the Kansas City metro. KC Pest Experts serves Lenexa from its Olathe office.
 
-Suburban yards, landscaping, and seasonal weather shifts commonly drive ants, spiders, mosquitoes, ticks, and occasional rodent activity.
+Lenexa is north of Olathe and west of Overland Park. Shawnee is to the north. These cities are also in Johnson County.
 
-For Lenexa, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## How Lenexa service works
 
-## Common service priorities in Lenexa
+Call or send a request and describe the property. The team can discuss [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) or [mosquito and tick control](/pest-and-wildlife-services/mosquitos-ticks-pest-control/). See [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/) for mice and rats.
 
-- General pest control for common household invaders
-- Mosquito and tick treatment for outdoor spaces
-- Rodent prevention around garages and foundations
-- Ongoing plan support for seasonal pest cycles
+## Nearby city pages
 
-## Services most requested in Lenexa
+- [Olathe, KS](/service-areas/olathe-ks/)
+- [Overland Park, KS](/service-areas/overland-park-ks/)
+- [Shawnee, KS](/service-areas/shawnee-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Lenexa
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

@@ -1,6 +1,6 @@
 ---
 title: "3 Signs of Bedbugs"
-description: "Bedbugs are stubborn pests that are notoriously difficult to control. Because they aren’t easily visible to the naked eye, they may go unnoticed for quite some tim..."
+description: "Common signs of bed bugs, which can be hard to see until the problem grows."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/3-signs-of-bedbugs.jpg"

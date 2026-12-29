@@ -4,11 +4,10 @@ description: "Rodents establish their winter nests in the spring \u2013 a critic
 pubDate: 2026-04-20
 author: "KC Pest Experts"
 seriesTopicId: "2026-W16-create-an-article-about-why-starting-pest-contro"
-seriesHubSlug: "series-overview-2026-w16-create-an-article-about-why-starting-pest-contr"
+seriesHubSlug: "springs-advantage-protecting-your-home-now"
 seriesPart: 2
-seriesTitle: "Create an article about why starting pest control treatment right now in the spring is necessary and better than waiting until later in the summer"
+seriesTitle: "Spring pest prevention"
 ---
-# Spring Rodent Nesting: Proactive Protection in Kansas City
 
 As the Kansas City metro emerges from winter, a significant shift occurs within rodent populations. Driven by increased daylight hours and rising temperatures, rodents – primarily mice and rats – actively seek out suitable locations to establish their winter nests. This ‘nesting season’ presents a unique opportunity for proactive pest control, significantly more effective than waiting for a full-blown infestation.
 
@@ -37,20 +36,6 @@ Given this active nesting period, immediate action is crucial. Here’s what you
 
 ## Working with a Pest Control Professional
 
-While DIY measures can be effective, a professional pest control service offers expertise and targeted treatments. A technician can accurately identify rodent species, assess your property’s vulnerabilities, and develop a customized control plan. They can also utilize rodenticides safely and effectively, minimizing risks to pets and children. [Kansas City Pest Experts - Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service) 
+While DIY measures can be effective, a professional pest control service offers expertise and targeted treatments. A technician can accurately identify rodent species, assess your property’s vulnerabilities, and develop a customized control plan. They can also utilize rodenticides safely and effectively, minimizing risks to pets and children. [Kansas City Pest Experts - Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service/) 
 
 **Disclaimer:** *While proactive measures can significantly reduce the risk of rodent infestations, results may vary depending on factors such as property conditions and rodent behavior. Always consult with a qualified pest control professional for personalized advice and treatment.*
-
----
-
-## This week’s series
-
-This piece is part of our series **Create an article about why starting pest control treatment right now in the spring is necessary and better than waiting until later in the summer**. Start with the [series overview](/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr).
-
-**Articles in this series:**
-
-- [Spring's Advantage: Protecting Your Home Now](/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr)
-- [Kansas Ants: Spring Scouting – A Targeted Approach](/pest-control-blog/kansas-ants-spring-scouting-a-targeted-approach)
-- Spring Rodent Nesting: Proactive Protection in Kansas City *(this article)*
-- [Spring Termite Threats: Proactive Protection in Kansas City](/pest-control-blog/spring-termite-threats-proactive-protection-in-kansas-city)
-

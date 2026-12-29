@@ -34,4 +34,6 @@ We inspect active pest pressure on and around the dock, clear webs and nest site
 
 If you are seeing dock pests or want a seasonal plan before peak activity, request service and describe your property type and location.
 
+Related pages: [spider control](/pest-and-wildlife-services/spider-pest-control-service/), [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/), and [Lee's Summit](/service-areas/lee-s-summit-mo/) for a nearby lake-area city page.
+
 *Photo: [Private boat dock on Lake Bruin](https://commons.wikimedia.org/wiki/File:Private_boat_dock_on_Lake_Bruin_IMG_7481_1.jpg) by Billy Hathorn, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*

@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Prairie Village, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Prairie Village, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Prairie Village, Johnson County, Kansas, from KC Pest Experts."
 previewImage: "/images/cities/prairie-village-ks.jpg"
-previewAlt: "Prairie Village, KS city landmark photo"
+previewAlt: "Children playing in a shallow stone-lined stream in a Prairie Village, Kansas park"
 isLocation: true
 city: "Prairie Village"
 state: "KS"
@@ -10,27 +10,22 @@ population: 22957
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Prairie Village, KS** with response-focused scheduling and practical treatment planning.
+**Prairie Village, Kansas**, is a small city in Johnson County. KC Pest Experts serves Prairie Village from its office in Olathe.
 
-Mature tree canopy and established neighborhoods can increase pressure from carpenter ants, spiders, and termite risk zones.
+The city sits northeast of Overland Park and north of Leawood.
 
-For Prairie Village, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Prairie Village service links
 
-## Common service priorities in Prairie Village
+Call or send a request. See [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) and [carpenter ant control](/pest-and-wildlife-services/carpenter-ants-pest-control/).
 
-- Carpenter ant control around moisture-prone wood
-- Spider reduction in shaded exterior zones
-- Preventive termite monitoring and treatment
-- Seasonal prevention for recurring household pests
+## Nearby city pages
 
-## Services most requested in Prairie Village
+- [Overland Park, KS](/service-areas/overland-park-ks/)
+- [Leawood, KS](/service-areas/leawood-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Prairie Village
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

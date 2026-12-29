@@ -21,3 +21,19 @@ Our service team handles both active infestations and prevention plans, with pra
 - Boat dock pest control for lake properties and marinas
 
 If you are unsure which service applies to your situation, submit a request and describe what you are seeing. We will recommend the right next step.
+
+Service pages:
+
+- [General pest control](/pest-and-wildlife-services/local-pest-control-experts/)
+- [Bed bug extermination](/pest-and-wildlife-services/bed-bug-service/)
+- [Termite control](/pest-and-wildlife-services/termite-control-service/)
+- [Pre-construction termite treatments](/pest-and-wildlife-services/pre-construction-termite-treatments/)
+- [Rodent control](/pest-and-wildlife-services/rodent-pest-control-service/)
+- [Mosquito and tick control](/pest-and-wildlife-services/mosquitos-ticks-pest-control/)
+- [Spider control](/pest-and-wildlife-services/spider-pest-control-service/)
+- [Carpenter ant control](/pest-and-wildlife-services/carpenter-ants-pest-control/)
+- [Wildlife control](/pest-and-wildlife-services/wildlife-control-services/)
+- [Attic cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/)
+- [Boat dock pest control](/pest-and-wildlife-services/boat-dock-pest-control/)
+
+See [areas served](/pest-control-service-areas/) for city pages.

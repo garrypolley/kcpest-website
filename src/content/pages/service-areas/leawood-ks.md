@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Leawood, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Leawood, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Leawood, Johnson County, Kansas, from KC Pest Experts in Olathe."
 previewImage: "/images/cities/leawood-ks.jpg"
-previewAlt: "Leawood, KS city landmark photo"
+previewAlt: "People waiting in a spaced indoor line in a Leawood, Kansas public building"
 isLocation: true
 city: "Leawood"
 state: "KS"
@@ -10,27 +10,23 @@ population: 33716
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Leawood, KS** with response-focused scheduling and practical treatment planning.
+**Leawood, Kansas**, is a Johnson County city on the Kansas side of the Kansas City metro. KC Pest Experts serves Leawood from Olathe.
 
-Mature tree canopy and established neighborhoods can increase pressure from carpenter ants, spiders, and termite risk zones.
+Leawood borders Overland Park to the west. Prairie Village is to the north. Kansas City, Missouri, is across the state line to the east.
 
-For Leawood, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Leawood service links
 
-## Common service priorities in Leawood
+If you see large ants near damp wood, read [carpenter ant control](/pest-and-wildlife-services/carpenter-ants-pest-control/). For termite questions, read [termite control](/pest-and-wildlife-services/termite-control-service/). For spiders, read [spider control](/pest-and-wildlife-services/spider-pest-control-service/).
 
-- Carpenter ant control around moisture-prone wood
-- Spider reduction in shaded exterior zones
-- Preventive termite monitoring and treatment
-- Seasonal prevention for recurring household pests
+## Nearby city pages
 
-## Services most requested in Leawood
+- [Overland Park, KS](/service-areas/overland-park-ks/)
+- [Prairie Village, KS](/service-areas/prairie-village-ks/)
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Leawood
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

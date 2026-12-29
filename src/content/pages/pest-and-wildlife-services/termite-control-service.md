@@ -2,7 +2,7 @@
 title: "Termite Treatments | Kansas City, MO | KC Pest Experts"
 description: "Termite control services in the Kansas City metro area, including active treatment and bait station monitoring."
 previewImage: "/images/services/termite.jpg"
-previewAlt: "Termite treatment service preview"
+previewAlt: "Close-up of a termite with large jaws on damaged wood"
 navLabel: "Termite Control"
 isService: true
 order: 30
@@ -25,3 +25,5 @@ For ongoing monitoring and prevention, bait station systems can be installed and
 - Soft or hollow-sounding wood
 
 If you suspect termites, schedule an inspection as soon as possible.
+
+For new construction, see [pre-construction termite treatments](/pest-and-wildlife-services/pre-construction-termite-treatments/). Carpenter ants are a different wood pest; see [carpenter ant control](/pest-and-wildlife-services/carpenter-ants-pest-control/).

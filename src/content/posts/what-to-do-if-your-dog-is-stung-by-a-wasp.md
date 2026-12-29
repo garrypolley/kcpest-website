@@ -1,6 +1,6 @@
 ---
 title: "What to Do if Your Dog Is Stung by a Wasp"
-description: "Dogs are curious about nature and usually want to explore the outdoors and chase any bugs they see while there. However, if one of these insects happens to be a wasp, it ..."
+description: "What to do if a dog is stung by a wasp, plus notes on reducing wasp encounters."
 pubDate: 2023-02-23
 author: "KC Pest Experts"
 coverImage: "/images/blog/what-to-do-if-your-dog-is-stung-by-a-wasp.webp"
@@ -23,4 +23,4 @@ The pain from a wasp sting can be distressing for your pet. Creating a soothing 
 
 While most dogs handle wasp stings with mild reactions, some may experience allergic responses requiring prompt attention. Keep a close watch for signs of severe swelling, breathing difficulties, or other unusual symptoms beyond the sting site. If any concerning symptoms arise, promptly seek veterinary care. Veterinarians can administer antihistamines and offer pest control advice to minimize future insect encounters.
 
-For comprehensive pest control solutions tailored to your needs, consider KC Pest Experts . Serving Kansas City Metro Area, KC Pest Experts has been safeguarding homes and businesses from pests for 11 years. Their expert team provides efficient and pet-friendly services to keep your environment pest-free and your furry companions safe. For more details about their services, visit their website or contact ( 913) 600-5247 .
+For comprehensive pest control solutions tailored to your needs, consider KC Pest Experts . Serving Kansas City Metro Area, KC Pest Experts has been safeguarding homes and businesses from pests for 15 years. Their expert team provides efficient and pet-friendly services to keep your environment pest-free and your furry companions safe. For more details about their services, visit their website or contact ( 913) 600-5247 .

@@ -77,3 +77,87 @@
   to = "/sitemap-index.xml"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about-us/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about/"
+  to = "/about-us/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr"
+  to = "/springs-advantage-protecting-your-home-now/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr/"
+  to = "/springs-advantage-protecting-your-home-now/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr"
+  to = "/springs-advantage-protecting-your-home-now/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w16-create-an-article-about-why-starting-pest-contr/"
+  to = "/springs-advantage-protecting-your-home-now/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w19-news-tie-in-ap-story-https-apnews-com-article-h"
+  to = "/protect-your-home-air-quality-and-pest-risk/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w19-news-tie-in-ap-story-https-apnews-com-article-h/"
+  to = "/protect-your-home-air-quality-and-pest-risk/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w19-news-tie-in-ap-story-https-apnews-com-article-h"
+  to = "/protect-your-home-air-quality-and-pest-risk/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w19-news-tie-in-ap-story-https-apnews-com-article-h/"
+  to = "/protect-your-home-air-quality-and-pest-risk/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc"
+  to = "/bat-exclusion-in-the-kc-metro-schools-and-your-home/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc/"
+  to = "/bat-exclusion-in-the-kc-metro-schools-and-your-home/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc"
+  to = "/bat-exclusion-in-the-kc-metro-schools-and-your-home/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc/"
+  to = "/bat-exclusion-in-the-kc-metro-schools-and-your-home/"
+  status = 301
+  force = true

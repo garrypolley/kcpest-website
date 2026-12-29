@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Gladstone, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Gladstone, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Gladstone, Clay County, Missouri, from KC Pest Experts."
 previewImage: "/images/cities/gladstone-mo.png"
-previewAlt: "Official Gladstone, MO municipal image"
+previewAlt: "Gladstone, Missouri city logo on a black background"
 isLocation: true
 city: "Gladstone"
 state: "MO"
@@ -10,27 +10,22 @@ population: 27000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Gladstone, MO** with response-focused scheduling and practical treatment planning.
+**Gladstone, Missouri**, is a Clay County city in the Northland of the Kansas City metro. KC Pest Experts serves Gladstone from Olathe, Kansas.
 
-Dense neighborhoods, mixed-use buildings, and older structures often see higher rodent and cockroach pressure if entry points are not controlled.
+Gladstone is north of Kansas City, Missouri. Liberty, the Clay County seat, is farther north.
 
-For Gladstone, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Gladstone service links
 
-## Common service priorities in Gladstone
+If you hear activity in walls or see droppings, start with [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/). For attic cleanup after animals, see [attic cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/).
 
-- Rodent control and exclusion planning
-- Cockroach treatment in high-traffic structures
-- General pest service for ongoing prevention
-- Targeted follow-up to reduce rebound activity
+## Nearby city pages
 
-## Services most requested in Gladstone
+- [Liberty, MO](/service-areas/liberty-mo/)
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Gladstone
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

@@ -22,7 +22,7 @@ const { locations } = Astro.props;
 <section class="section-shell pb-8 md:pb-12">
   <h2 class="text-3xl font-black md:text-4xl">Kansas City Metro Areas Served</h2>
   <p class="mt-2 max-w-3xl text-slate-600">
-    Explore city-specific pages with local pest pressure insights, recommended service priorities, and quick access to request service.
+    Open a city page for the city, county, and state, plus links to pest and wildlife services.
   </p>
   <div class="mt-6 max-w-xl">
     <label for="areas-served-search" class="mb-2 block text-sm font-semibold text-brand-ink">Search by city</label>
@@ -38,7 +38,7 @@ const { locations } = Astro.props;
     {
       locations.map((location) => (
         <a
-          href={`/${location.id}`}
+          href={`/${location.id}/`}
           data-city={`${location.data.city ?? ""}, ${location.data.state ?? ""}`}
           class="group rounded-2xl border border-brand-blue/10 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
         >

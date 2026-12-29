@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Shawnee, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Shawnee, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Shawnee, Johnson County, Kansas, from KC Pest Experts."
 previewImage: "/images/cities/shawnee-ks.png"
-previewAlt: "Official Shawnee, KS municipal image"
+previewAlt: "Shawnee, Kansas city logo on a black background"
 isLocation: true
 city: "Shawnee"
 state: "KS"
@@ -10,27 +10,23 @@ population: 68353
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Shawnee, KS** with response-focused scheduling and practical treatment planning.
+**Shawnee, Kansas**, is in Johnson County, in the Kansas City metro. KC Pest Experts serves Shawnee from Olathe.
 
-Suburban yards, landscaping, and seasonal weather shifts commonly drive ants, spiders, mosquitoes, ticks, and occasional rodent activity.
+Shawnee is northwest of Overland Park and north of Lenexa. Kansas City, Kansas, is the neighboring city to the north in Wyandotte County.
 
-For Shawnee, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Services Shawnee customers can request
 
-## Common service priorities in Shawnee
+Use the form to name the issue, or pick [carpenter ant control](/pest-and-wildlife-services/carpenter-ants-pest-control/), [termite control](/pest-and-wildlife-services/termite-control-service/), or [wildlife control](/pest-and-wildlife-services/wildlife-control-services/) if that matches what you see.
 
-- General pest control for common household invaders
-- Mosquito and tick treatment for outdoor spaces
-- Rodent prevention around garages and foundations
-- Ongoing plan support for seasonal pest cycles
+## Nearby city pages
 
-## Services most requested in Shawnee
+- [Lenexa, KS](/service-areas/lenexa-ks/)
+- [Overland Park, KS](/service-areas/overland-park-ks/)
+- [Kansas City, KS](/service-areas/kansas-city-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Shawnee
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

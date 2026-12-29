@@ -1,6 +1,6 @@
 ---
 title: "Why Do Roaches Enter Homes?"
-description: "The cockroach is among the most common indoor pests. These critters often find their way into homes through small openings around doors, windows, and plumbing pipes, and ..."
+description: "Why cockroaches enter homes through small openings and what draws them inside."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/why-do-roaches-enter-homes.jpg"
