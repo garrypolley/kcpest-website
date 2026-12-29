@@ -1,13 +1,11 @@
 ---
 title: "Rodent Control: A Comprehensive Guide to Mice Removal and Prevention"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "A guide to rodent habits, hiding spots, and rodent control for Kansas City homes and businesses."
 pubDate: 2024-10-07
 author: "KC Pest Experts"
 coverImage: "/images/blog/rodent-control-a-comprehensive-guide-to-mice-removal-and-prevention.webp"
 coverAlt: "Rodent Control: A Comprehensive Guide to Mice Removal and Prevention"
 ---
-
-## The Uninvited Housemates: A Comprehensive Guide to Rodent Control
 
 Rodents are unwelcome guests that can bring disease, destruction, and discomfort to your home or business. As a leading pest control company, we've seen firsthand the devastation these tiny critters can cause. In this article, we'll delve into the world of rodents, exploring their habits, hiding spots, and the importance of effective rodent control.
 

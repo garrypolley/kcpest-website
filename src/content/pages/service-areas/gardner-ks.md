@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Gardner, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Gardner, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Gardner, Johnson County, Kansas, from KC Pest Experts in Olathe."
 previewImage: "/images/cities/gardner-ks.png"
-previewAlt: "Official Gardner, KS municipal image"
+previewAlt: "Gardner, Kansas city logo on a black background"
 isLocation: true
 city: "Gardner"
 state: "KS"
@@ -10,27 +10,21 @@ population: 23500
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Gardner, KS** with response-focused scheduling and practical treatment planning.
+**Gardner, Kansas**, is in southern Johnson County. KC Pest Experts serves Gardner from Olathe, which lies to the northeast.
 
-Growing neighborhoods near open land and greenbelts can experience stronger wildlife and rodent pressure, especially in attics, crawlspaces, and exterior edges.
+Gardner and Olathe are both Johnson County cities in the Kansas City metro.
 
-For Gardner, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Gardner service links
 
-## Common service priorities in Gardner
+If wildlife is entering a building, start with [wildlife control](/pest-and-wildlife-services/wildlife-control-services/). If the attic needs cleanup after animals, see [attic cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/). New builds can ask about [pre-construction termite treatments](/pest-and-wildlife-services/pre-construction-termite-treatments/).
 
-- Wildlife control for raccoon and squirrel intrusions
-- Rodent control and structural entry-point review
-- Seasonal perimeter treatment for household pests
-- Mosquito and tick reduction around larger lots
+## Nearby city pages
 
-## Services most requested in Gardner
+- [Olathe, KS](/service-areas/olathe-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Gardner
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

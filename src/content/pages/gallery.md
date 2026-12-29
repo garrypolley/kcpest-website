@@ -1,9 +1,9 @@
 ---
-title: "View Our Gallery | Kansas City, MO | KC Pest Experts"
-description: "Browse photos and videos from KC Pest Experts service work across the Kansas City metro area."
+title: "View Our Gallery | KC Pest Experts"
+description: "KC Pest Experts does not have job photos posted in this gallery yet. Call (913) 600-5247 if you want to ask about a service."
 order: 60
 ---
 
-View photos and videos from KC Pest Experts service work across the Kansas City metro area.
+This gallery does not have photos yet.
 
-This gallery section is being refreshed as we migrate the site. If you need examples of specific treatment types, call **(913) 600-5247** and we can share related service photos.
+If you want to ask about a service, call **(913) 600-5247** or [request service](/pest-control-service/#request-form).

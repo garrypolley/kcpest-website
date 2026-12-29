@@ -1,13 +1,13 @@
 ---
 title: "The Bedbug Dilemma"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "Bed bugs feed on blood at night and have been a household pest for a long time."
 pubDate: 2024-03-14
 author: "KC Pest Experts"
 coverImage: "/images/blog/the-bedbug-dilemma.jpg"
 coverAlt: "The Bedbug Dilemma"
 ---
 
-Growing up in Missouri, the only time I heard the word Bedbug was in reference to an overused bed time joke. “Don’t let the bedbugs bite” has become all too serious a phrase for me after my current 13 years’ experience as a professional exterminator. Bedbugs are truly a fascinating little parasite that have caused many problems for humans for over 2000 years. The earliest known reports of bedbugs come from Ancient Greek records. Over time, they have moved through the Middle East, Asia, Europe and eventually to America.
+Growing up in Missouri, the only time I heard the word Bedbug was in reference to an overused bed time joke. “Don’t let the bedbugs bite” has become all too serious a phrase for me after my 15 years of experience as a professional exterminator. Bedbugs are truly a fascinating little parasite that have caused many problems for humans for over 2000 years. The earliest known reports of bedbugs come from Ancient Greek records. Over time, they have moved through the Middle East, Asia, Europe and eventually to America.
 
 Bedbugs, being parasitic insects that feed exclusively on blood, prefer humans as their host. Generally speaking, bedbugs are nocturnal and feed on their host at night. They use a saw-like method with their stylet mandibles to cut through skin and get their fill of blood, with an average feeding lasting anywhere from 10 to 20 minutes. Unbelievably, as they begin the process of sawing through human skin, their saliva injects anticoagulants and painkillers which enable them to feed on their host without the host being aware.
 

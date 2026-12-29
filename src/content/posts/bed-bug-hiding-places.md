@@ -1,6 +1,6 @@
 ---
 title: "Bed Bug Hiding Places"
-description: "Discussion major concepts about Bed Bugs and where they can be found."
+description: "Where bed bugs hide in homes, including beds, furniture, and nearby cracks."
 pubDate: 2024-10-06
 author: "KC Pest Experts"
 coverImage: "/images/blog/bed-bug-hiding-places.webp"

@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Independence, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Independence, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Independence, Jackson County, Missouri, from KC Pest Experts in Olathe, Kansas."
 previewImage: "/images/cities/independence-mo.jpg"
-previewAlt: "Independence, MO city landmark photo"
+previewAlt: "Log cabin with a white porch, stone chimneys, and a lawn in Independence, Missouri"
 isLocation: true
 city: "Independence"
 state: "MO"
@@ -10,27 +10,24 @@ population: 121000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Independence, MO** with response-focused scheduling and practical treatment planning.
+**Independence, Missouri**, is a Jackson County city east of Kansas City, Missouri. It is one of the two Jackson County seats. KC Pest Experts serves Independence from Olathe, Kansas.
 
-Dense neighborhoods, mixed-use buildings, and older structures often see higher rodent and cockroach pressure if entry points are not controlled.
+Independence and Kansas City, Missouri, share a metro area.
 
-For Independence, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Independence service links
 
-## Common service priorities in Independence
+Request service for homes or businesses. Related pages include [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/), [termite control](/pest-and-wildlife-services/termite-control-service/), and [wildlife control](/pest-and-wildlife-services/wildlife-control-services/).
 
-- Rodent control and exclusion planning
-- Cockroach treatment in high-traffic structures
-- General pest service for ongoing prevention
-- Targeted follow-up to reduce rebound activity
+## Nearby city pages
 
-## Services most requested in Independence
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
+- [Blue Springs, MO](/service-areas/blue-springs-mo/)
+- [Lee's Summit, MO](/service-areas/lee-s-summit-mo/)
+- [Raytown, MO](/service-areas/raytown-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Independence
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

@@ -1,6 +1,6 @@
 ---
 title: "Preventative vs. Procrastination"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "Why routine pest prevention, including quarterly service, can keep home and business pests in check."
 pubDate: 2024-03-14
 author: "KC Pest Experts"
 coverImage: "/images/blog/preventative-vs-procrastination.jpg"

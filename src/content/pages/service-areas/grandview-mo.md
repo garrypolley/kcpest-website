@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Grandview, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Grandview, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Grandview, Jackson County, Missouri, from KC Pest Experts in Olathe, Kansas."
 previewImage: "/images/cities/grandview-mo.jpg"
-previewAlt: "Grandview, MO city landmark photo"
+previewAlt: "Airplane flying through a cloudy sky above Grandview, Missouri"
 isLocation: true
 city: "Grandview"
 state: "MO"
@@ -10,27 +10,23 @@ population: 26000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Grandview, MO** with response-focused scheduling and practical treatment planning.
+**Grandview, Missouri**, is a Jackson County city south of Kansas City, Missouri. KC Pest Experts serves Grandview from Olathe, Kansas.
 
-Dense neighborhoods, mixed-use buildings, and older structures often see higher rodent and cockroach pressure if entry points are not controlled.
+Grandview is on the Missouri side of the metro. Belton, in Cass County, is farther south.
 
-For Grandview, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Grandview service links
 
-## Common service priorities in Grandview
+Request [general pest control](/pest-and-wildlife-services/local-pest-control-experts/), [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/), or [spider control](/pest-and-wildlife-services/spider-pest-control-service/) if those match the issue.
 
-- Rodent control and exclusion planning
-- Cockroach treatment in high-traffic structures
-- General pest service for ongoing prevention
-- Targeted follow-up to reduce rebound activity
+## Nearby city pages
 
-## Services most requested in Grandview
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
+- [Belton, MO](/service-areas/belton-mo/)
+- [Raymore, MO](/service-areas/raymore-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Grandview
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

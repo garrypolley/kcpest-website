@@ -2,7 +2,7 @@
 title: "Spider Pest Control | Kansas City, MO | KC Pest Experts"
 description: "Spider control services in the Kansas City metro area, including treatment for common house spiders, brown recluses, wolf spiders, and black widows."
 previewImage: "/images/services/spider.jpg"
-previewAlt: "Spider control service preview"
+previewAlt: "Gloved hands holding a spider under a glass on a card"
 navLabel: "Spider Control"
 isService: true
 order: 70
@@ -25,3 +25,5 @@ Spider activity in homes often signals both harborage and available prey insects
 - Repeated sightings in low-traffic spaces
 
 If spider sightings are increasing, schedule an inspection and treatment plan.
+
+See also [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) and [areas served](/pest-control-service-areas/).

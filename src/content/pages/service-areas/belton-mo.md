@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Belton, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Belton, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Belton, Cass County, Missouri, from KC Pest Experts in Olathe, Kansas."
 previewImage: "/images/cities/belton-mo.jpg"
-previewAlt: "Official Belton, MO municipal image"
+previewAlt: "Brick fire station with four garage doors, red columns, and a curved office wing in Belton, Missouri"
 isLocation: true
 city: "Belton"
 state: "MO"
@@ -10,27 +10,23 @@ population: 24000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Belton, MO** with response-focused scheduling and practical treatment planning.
+**Belton, Missouri**, is in Cass County, south of Kansas City. KC Pest Experts serves Belton from Olathe, Kansas.
 
-Growing neighborhoods near open land and greenbelts can experience stronger wildlife and rodent pressure, especially in attics, crawlspaces, and exterior edges.
+Cass County is one of the Missouri counties in the Kansas City metro. Raymore is another Cass County city served on this site.
 
-For Belton, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Belton service links
 
-## Common service priorities in Belton
+If animals are in an attic or crawlspace, see [wildlife control](/pest-and-wildlife-services/wildlife-control-services/) and [attic cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/). For mice or rats, see [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/).
 
-- Wildlife control for raccoon and squirrel intrusions
-- Rodent control and structural entry-point review
-- Seasonal perimeter treatment for household pests
-- Mosquito and tick reduction around larger lots
+## Nearby city pages
 
-## Services most requested in Belton
+- [Raymore, MO](/service-areas/raymore-mo/)
+- [Grandview, MO](/service-areas/grandview-mo/)
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Belton
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

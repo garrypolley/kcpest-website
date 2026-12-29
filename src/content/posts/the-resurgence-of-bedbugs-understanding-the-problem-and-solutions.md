@@ -1,15 +1,13 @@
 ---
 title: "Bedbugs in your Bed, and Couch?"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "Bed bugs can hide in beds and couches. This article covers the problem and common solutions."
 pubDate: 2024-10-07
 author: "KC Pest Experts"
 coverImage: "/images/blog/the-resurgence-of-bedbugs-understanding-the-problem-and-solutions.png"
 coverAlt: "Bedbugs in your Bed, and Couch?"
 ---
 
-## The Resurgence of Bedbugs: Understanding the Problem and Solutions
-
-As a pest control professional with 13 years of experience, I've seen firsthand the devastating impact of bedbugs on individuals and communities. These tiny parasites have plagued humans for over 2,000 years, with ancient Greek records documenting their presence.
+As a pest control professional with 15 years of experience, I've seen firsthand the devastating impact of bedbugs on individuals and communities. These tiny parasites have plagued humans for over 2,000 years, with ancient Greek records documenting their presence.
 
 The Bedbug Problem
 

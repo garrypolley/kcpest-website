@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Liberty, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Liberty, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Liberty, the Clay County seat in Missouri, from KC Pest Experts in Olathe, Kansas."
 previewImage: "/images/cities/liberty-mo.png"
-previewAlt: "Official Liberty, MO municipal image"
+previewAlt: "Liberty, Missouri America 250 seal with 1776 and 2026"
 isLocation: true
 city: "Liberty"
 state: "MO"
@@ -10,27 +10,22 @@ population: 31000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Liberty, MO** with response-focused scheduling and practical treatment planning.
+**Liberty, Missouri**, is the county seat of Clay County. It is in the Northland, north of the Missouri River. KC Pest Experts serves Liberty from Olathe, Kansas.
 
-Suburban yards, landscaping, and seasonal weather shifts commonly drive ants, spiders, mosquitoes, ticks, and occasional rodent activity.
+Gladstone is another Clay County city nearby.
 
-For Liberty, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Liberty service links
 
-## Common service priorities in Liberty
+Ask about [general pest control](/pest-and-wildlife-services/local-pest-control-experts/), [termite control](/pest-and-wildlife-services/termite-control-service/), or [mosquito and tick control](/pest-and-wildlife-services/mosquitos-ticks-pest-control/).
 
-- General pest control for common household invaders
-- Mosquito and tick treatment for outdoor spaces
-- Rodent prevention around garages and foundations
-- Ongoing plan support for seasonal pest cycles
+## Nearby city pages
 
-## Services most requested in Liberty
+- [Gladstone, MO](/service-areas/gladstone-mo/)
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Liberty
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

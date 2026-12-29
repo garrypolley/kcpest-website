@@ -1,6 +1,6 @@
 ---
 title: "Signs of Carpenter Ant Infestation"
-description: "Carpenter ants are large black or red ants that chew through wood, creating tunnels and nests inside walls, ceilings, and trim. They’re not a threat to humans, but..."
+description: "Signs of carpenter ants, including large ants and wood damage inside walls or trim."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/3-signs-of-carpenter-ant-infestation.webp"

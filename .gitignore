@@ -29,3 +29,6 @@ data/logs/
 
 # Local Netlify folder
 .netlify
+
+# Vale style packs are installed with `vale sync`.
+styles/

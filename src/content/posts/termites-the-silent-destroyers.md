@@ -1,6 +1,6 @@
 ---
 title: "Termites, the silent Destroyers"
-description: "Based in Kansas City, MO, KC Pest Experts provides expert pest control services for your home or business. Call (913) 600-5247 today to learn more!"
+description: "Eastern subterranean termites live in the soil and can damage Kansas City homes if they are not found."
 pubDate: 2024-03-14
 author: "KC Pest Experts"
 coverImage: "/images/blog/termites-the-silent-destroyers.jpg"

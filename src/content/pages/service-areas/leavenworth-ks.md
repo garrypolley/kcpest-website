@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Leavenworth, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Leavenworth, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Leavenworth, Leavenworth County, Kansas, from KC Pest Experts."
 previewImage: "/images/cities/leavenworth-ks.jpg"
-previewAlt: "Leavenworth, KS city landmark photo"
+previewAlt: "Bronze bear statue sitting on a downtown sidewalk in Leavenworth, Kansas"
 isLocation: true
 city: "Leavenworth"
 state: "KS"
@@ -10,27 +10,21 @@ population: 37600
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Leavenworth, KS** with response-focused scheduling and practical treatment planning.
+**Leavenworth, Kansas**, is the county seat of Leavenworth County. It is north of the core Kansas City metro, on the Missouri River. KC Pest Experts serves Leavenworth from Olathe.
 
-River-adjacent corridors and mixed commercial-residential areas can see elevated rodent pressure, moisture-related pest issues, and seasonal invaders.
+Leavenworth County is one of the Kansas counties in the Kansas City metro.
 
-For Leavenworth, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Leavenworth service links
 
-## Common service priorities in Leavenworth
+Ask about [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/), [general pest control](/pest-and-wildlife-services/local-pest-control-experts/), or [mosquito and tick control](/pest-and-wildlife-services/mosquitos-ticks-pest-control/) if those match the property.
 
-- Rodent control near utility and foundation access points
-- General pest control for moisture-driven invaders
-- Cockroach and ant treatment planning
-- Preventive recurring service for long-term stability
+## Nearby city pages
 
-## Services most requested in Leavenworth
+- [Kansas City, KS](/service-areas/kansas-city-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Leavenworth
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

@@ -23,7 +23,7 @@ After birds, rodents, or other wildlife have been in an attic or crawlspace, the
     <span class="mt-2 block">This is the kind of debris and contamination—nesting material, feces, and ruined insulation—that has to be removed before disinfectant treatment and new insulation make sense.</span>
     <span class="mt-3 block">
       <strong class="font-semibold text-brand-ink">Related:</strong>
-      <a href="/pest-and-wildlife-services/wildlife-control-services">Wildlife Control Services</a> is often coordinated with this work so entry points are addressed and the same problems do not return after cleanup.
+      <a href="/pest-and-wildlife-services/wildlife-control-services/">Wildlife Control Services</a> is often coordinated with this work so entry points are addressed and the same problems do not return after cleanup. See also <a href="/pest-and-wildlife-services/rodent-pest-control-service/">rodent control</a>.
     </span>
   </figcaption>
 </figure>
@@ -65,4 +65,4 @@ When contaminated material is removed, **replacement insulation**—often pest-r
 
 ## How this fits with wildlife control
 
-Attic disinfectant and insulation cleanup is a natural follow-on to trapping, removal, and wildlife management. If animals are still active or entry points are open, we coordinate with **[Wildlife Control Services](/pest-and-wildlife-services/wildlife-control-services)** so the full sequence—remove the pest, remove the mess, disinfect and deodorize, seal, reinsulate—works as one plan.
+Attic disinfectant and insulation cleanup is a natural follow-on to trapping, removal, and wildlife management. If animals are still active or entry points are open, we coordinate with **[Wildlife Control Services](/pest-and-wildlife-services/wildlife-control-services/)** so the full sequence—remove the pest, remove the mess, disinfect and deodorize, seal, reinsulate—works as one plan. Mice and rats are covered on **[rodent control](/pest-and-wildlife-services/rodent-pest-control-service/)**.

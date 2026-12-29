@@ -4,11 +4,10 @@ description: "Bats often sneak into buildings through surprisingly small opening
 pubDate: 2026-08-11
 author: "KC Pest Experts"
 seriesTopicId: "2026-W33-news-tied-kansas-city-midwest-series-on-bat-excl"
-seriesHubSlug: "series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc"
+seriesHubSlug: "bat-exclusion-in-the-kc-metro-schools-and-your-home"
 seriesPart: 1
 seriesTitle: "Bat Exclusion Complexity in the Midwest"
 ---
-# Tiny Entry Points: Where Bats Find Their Way
 
 Bats are masters of finding access, and many Kansas City homeowners and property managers are surprised to learn just how small an opening a bat can squeeze through. While large chimneys and vents are obvious targets, bats frequently utilize less conspicuous entry points – particularly around roof vents, soffits, and the flashing that seals the gap between the roof and the chimney. These openings can be surprisingly small, often less than 1/2 inch, making them incredibly difficult to spot without a keen eye.
 
@@ -26,22 +25,6 @@ Beyond visual inspection, look for telltale signs of bat activity:
 *   **Sounds:** Bats emit high-pitched squeaks and chirps, especially at dusk and dawn. Listen carefully for these sounds near potential entry points.
 *   **Stains:** Bat urine and guano can stain wood and roofing materials.
 
-**Important Note:** Bats are protected by law. Before taking any action, consult with a qualified wildlife control professional like KC Pest Experts ([request service](/pest-control-service#request-form)) to ensure you’re following humane exclusion methods. Improper exclusion can be ineffective and potentially harmful to the bats. Following up with proper attic disinfection and insulation cleanup is essential after any bat activity [Attic Disinfectant & Insulation Cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup). 
+**Important Note:** Bats are protected by law. Before taking any action, consult with a qualified wildlife control professional like KC Pest Experts ([request service](/pest-control-service/#request-form)) to ensure you’re following humane exclusion methods. Improper exclusion can be ineffective and potentially harmful to the bats. Following up with proper attic disinfection and insulation cleanup is essential after any bat activity [Attic Disinfectant & Insulation Cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/). 
 
 For more information about bat behavior and conservation, visit the National Park Service website: [Bats on NPS](https://www.nps.gov/subjects/bats/index.htm)
-
----
-
-<!-- kcpest-series-footer:begin -->
-## This week’s series
-
-This piece is part of our series **Bat Exclusion Complexity in the Midwest**. Start with the [series overview](/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc).
-
-**Articles in this series:**
-
-- [Bat Exclusion in the KC Metro: Schools & Your Home](/pest-control-blog/series-overview-2026-w33-news-tied-kansas-city-midwest-series-on-bat-exc)
-- Tiny Entry Points: Where Bats Find Their Way *(this article)*
-- [Reaching for Bats: Roof Access & Safety in KC](/pest-control-blog/reaching-for-bats-roof-access-safety-in-kc)
-- [Humane Exclusion & Post-Exclusion Cleanup: Bat Removal Strategies](/pest-control-blog/humane-exclusion-post-exclusion-cleanup-bat-removal-strategies)
-
-<!-- kcpest-series-footer:end -->

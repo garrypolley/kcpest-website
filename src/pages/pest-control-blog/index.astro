@@ -24,11 +24,11 @@ const formatPubDate = (date: Date) =>
 >
   <section class="section-shell max-w-4xl py-14">
     <h1 class="text-4xl font-black tracking-tight">Pest Control Blog</h1>
-    <p class="mt-3 text-slate-600">Educational content migrated from the current site and kept in markdown for easy updates.</p>
+    <p class="mt-3 text-slate-600">Pest prevention notes and service guides from KC Pest Experts.</p>
     <div class="mt-10 space-y-4">
       {
         posts.map((post) => (
-          <a href={`/pest-control-blog/${post.id}`} class="block rounded-2xl border border-brand-blue/10 bg-white p-5 transition hover:shadow-md">
+          <a href={`/${post.id}/`} class="block rounded-2xl border border-brand-blue/10 bg-white p-5 transition hover:shadow-md">
             {
               post.data.coverImage && (
                 <div class="mb-4 overflow-hidden rounded-xl border border-brand-blue/10 bg-slate-100">

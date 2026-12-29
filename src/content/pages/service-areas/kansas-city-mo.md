@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Kansas City, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Kansas City, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Kansas City, Missouri, which spans Jackson, Clay, Platte, and Cass counties. KC Pest Experts is based in Olathe, Kansas."
 previewImage: "/images/cities/kansas-city-mo.jpg"
-previewAlt: "Official Kansas City, MO municipal image"
+previewAlt: "Downtown Kansas City, Missouri skyline under a cloudy sky"
 isLocation: true
 city: "Kansas City"
 state: "MO"
@@ -10,27 +10,25 @@ population: 510704
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Kansas City, MO** with response-focused scheduling and practical treatment planning.
+**Kansas City, Missouri**, is the largest city in Missouri and a major city of the metro. KC Pest Experts serves Kansas City, MO, from its office in Olathe, Kansas.
 
-Dense neighborhoods, mixed-use buildings, and older structures often see higher rodent and cockroach pressure if entry points are not controlled.
+Kansas City, Missouri, lies in Jackson, Clay, Platte, and Cass counties. It is on the Missouri River at its confluence with the Kansas River. Independence is the other Jackson County seat.
 
-For Kansas City, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Kansas City, MO service links
 
-## Common service priorities in Kansas City
+Use [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/) for mice or rats, [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) for common household pests, and [bed bug extermination](/pest-and-wildlife-services/bed-bug-service/) for bed bugs.
 
-- Rodent control and exclusion planning
-- Cockroach treatment in high-traffic structures
-- General pest service for ongoing prevention
-- Targeted follow-up to reduce rebound activity
+## Nearby city pages
 
-## Services most requested in Kansas City
+- [Kansas City, KS](/service-areas/kansas-city-ks/)
+- [Independence, MO](/service-areas/independence-mo/)
+- [Gladstone, MO](/service-areas/gladstone-mo/)
+- [Grandview, MO](/service-areas/grandview-mo/)
+- [Raytown, MO](/service-areas/raytown-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Kansas City
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

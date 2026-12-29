@@ -1,6 +1,6 @@
 ---
 title: "5 Common Cockroach Species"
-description: "If you think you’ve found a cockroach in your home, you may be wondering how to tell if it actually is one or what species it is. Depending on where you ..."
+description: "How to tell if an insect is a cockroach and which species are commonly found."
 pubDate: 2023-02-23
 author: "KC Pest Experts"
 coverImage: "/images/blog/5-common-cockroach-species.webp"

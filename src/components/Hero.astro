@@ -6,7 +6,7 @@ interface Props {
   ctaLabel?: string;
 }
 
-const requestHref = "/pest-control-service#request-form";
+const requestHref = "/pest-control-service/#request-form";
 const { title, subtitle, ctaHref = requestHref, ctaLabel = "Request Service" } = Astro.props;
 const showDesktopRequest = ctaHref !== requestHref;
 ---

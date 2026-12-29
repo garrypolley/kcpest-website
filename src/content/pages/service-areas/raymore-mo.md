@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Raymore, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Raymore, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Raymore, Cass County, Missouri, from KC Pest Experts."
 previewImage: "/images/cities/raymore-mo.jpg"
-previewAlt: "Raymore, MO city landmark photo"
+previewAlt: "Paved walking path beside a road and trees in Raymore, Missouri"
 isLocation: true
 city: "Raymore"
 state: "MO"
@@ -10,27 +10,23 @@ population: 25000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Raymore, MO** with response-focused scheduling and practical treatment planning.
+**Raymore, Missouri**, is a Cass County city in the southern Kansas City metro. KC Pest Experts serves Raymore from Olathe, Kansas.
 
-Growing neighborhoods near open land and greenbelts can experience stronger wildlife and rodent pressure, especially in attics, crawlspaces, and exterior edges.
+Belton is another Cass County city nearby.
 
-For Raymore, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Raymore service links
 
-## Common service priorities in Raymore
+New construction can ask about [pre-construction termite treatments](/pest-and-wildlife-services/pre-construction-termite-treatments/). Wildlife and attic issues can start with [wildlife control](/pest-and-wildlife-services/wildlife-control-services/).
 
-- Wildlife control for raccoon and squirrel intrusions
-- Rodent control and structural entry-point review
-- Seasonal perimeter treatment for household pests
-- Mosquito and tick reduction around larger lots
+## Nearby city pages
 
-## Services most requested in Raymore
+- [Belton, MO](/service-areas/belton-mo/)
+- [Lee's Summit, MO](/service-areas/lee-s-summit-mo/)
+- [Grandview, MO](/service-areas/grandview-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Raymore
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

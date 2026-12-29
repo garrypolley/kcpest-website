@@ -2,7 +2,7 @@
 title: "Pre-Construction Termite Treatments | Kansas City, MO | KC Pest Experts"
 description: "Pre-construction termite treatment options for Kansas City builds, including soil treatment and Bora-Care wood applications."
 previewImage: "/images/services/preconstruction-termite.jpg"
-previewAlt: "Pre-construction termite treatment preview"
+previewAlt: "Damaged wooden beam with mud tubes and insect damage in a crawlspace"
 navLabel: "Pre-Construction Termite"
 isService: true
 order: 40
@@ -19,3 +19,5 @@ One option is treating soil before or during concrete placement. This places the
 Another option is applying Bora-Care to framing lumber during the build process. This treatment provides long-term wood protection and is commonly used as part of pre-construction termite planning.
 
 For builders and homeowners planning new construction, contact us early so treatment can be scheduled at the correct phase.
+
+After the home is built, see [termite control](/pest-and-wildlife-services/termite-control-service/) for inspection and treatment of existing structures.

@@ -2,7 +2,7 @@
 title: "Bed Bug Treatments | Kansas City, MO | KC Pest Experts"
 description: "Bed bug extermination services in the Kansas City metro area, including heat treatment options and follow-up support."
 previewImage: "/images/services/bed-bug.webp"
-previewAlt: "Bed bug treatment service preview"
+previewAlt: "Close-up of bed bugs and dark spotting on a mattress seam"
 navLabel: "Bed Bug Extermination"
 isService: true
 order: 20
@@ -25,3 +25,5 @@ Our goal is complete control and lasting peace of mind. If bed bug activity cont
 - Live bugs or shed skins near beds and furniture
 
 If you suspect bed bugs, request service quickly to limit spread and shorten treatment time.
+
+See also [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) and [areas served](/pest-control-service-areas/).

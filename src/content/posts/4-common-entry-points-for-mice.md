@@ -1,6 +1,6 @@
 ---
 title: "4 Common Entry Points for Mice"
-description: "Finding a mouse in your house isn't generally a pleasant experience. And usually, when you see one mouse, it means there are many more hiding throughout your home. A..."
+description: "Common places mice use to enter a house, and why sealing those gaps matters."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/4-common-entry-points-for-mice.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "3 Reasons to Hire a Pest Control Specialist"
-description: "Pests can disrupt your household by feeding on wires and potentially damaging wood panels in the walls. Some home remedies, such as sealing holes, can prevent infestation..."
+description: "Reasons to hire a pest control specialist instead of relying only on home remedies."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/3-reasons-to-hire-a-pest-control-specialist.webp"

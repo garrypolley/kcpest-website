@@ -1,6 +1,6 @@
 ---
 title: "How to Prevent Spider Infestations"
-description: "It's never pleasant to come across spiders in your home, whether it's in the form of annoying spiderwebs in the attic or basement, or a live eight-legged arachn..."
+description: "Simple steps to reduce spiders at home: outdoor lighting, cleaning, and sealing entry points."
 pubDate: 2023-02-22
 author: "KC Pest Experts"
 coverImage: "/images/blog/how-to-prevent-spider-infestations.jpg"

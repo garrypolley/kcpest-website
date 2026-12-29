@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Olathe, KS | KC Pest Experts"
-description: "Local pest and wildlife control services in Olathe, KS with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "KC Pest Experts is based in Olathe, Johnson County, Kansas, and serves homes and businesses in Olathe and nearby cities."
 previewImage: "/images/cities/olathe-ks.jpg"
-previewAlt: "Official Olathe, KS municipal image"
+previewAlt: "Brick building, lawn, trees, and a metal outdoor sculpture in Olathe, Kansas"
 isLocation: true
 city: "Olathe"
 state: "KS"
@@ -10,27 +10,23 @@ population: 146341
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Olathe, KS** with response-focused scheduling and practical treatment planning.
+KC Pest Experts is based in **Olathe, Kansas**. The office is at 2001 East Prairie Circle, Unit B, Olathe, Kansas 66062.
 
-Growing neighborhoods near open land and greenbelts can experience stronger wildlife and rodent pressure, especially in attics, crawlspaces, and exterior edges.
+Olathe is a city in Johnson County, Kansas, and the county seat. Nearby cities include Lenexa to the north and Overland Park to the east. Gardner is to the southwest.
 
-In Olathe, neighborhood growth and nearby open areas can increase wildlife movement and attic intrusion risk, especially during seasonal shifts.
+## Services for Olathe properties
 
-## Common service priorities in Olathe
+The company offers pest and wildlife services for homes and businesses in Olathe. If animals have been in an attic, see [wildlife control](/pest-and-wildlife-services/wildlife-control-services/) and [attic cleanup](/pest-and-wildlife-services/attic-disinfectant-insulation-cleanup/). For mice or rats, see [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/).
 
-- Wildlife control for raccoon and squirrel intrusions
-- Rodent control and structural entry-point review
-- Seasonal perimeter treatment for household pests
-- Mosquito and tick reduction around larger lots
+## Nearby city pages
 
-## Services most requested in Olathe
+- [Overland Park, KS](/service-areas/overland-park-ks/)
+- [Lenexa, KS](/service-areas/lenexa-ks/)
+- [Gardner, KS](/service-areas/gardner-ks/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Olathe
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

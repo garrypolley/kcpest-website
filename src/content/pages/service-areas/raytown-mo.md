@@ -1,8 +1,8 @@
 ---
 title: "Pest Control in Raytown, MO | KC Pest Experts"
-description: "Local pest and wildlife control services in Raytown, MO with treatment plans aligned to neighborhood conditions and seasonal pressure."
+description: "Pest and wildlife service for Raytown, Jackson County, Missouri, from KC Pest Experts."
 previewImage: "/images/cities/raytown-mo.png"
-previewAlt: "Official Raytown, MO municipal image"
+previewAlt: "City of Raytown graphic with red lettering"
 isLocation: true
 city: "Raytown"
 state: "MO"
@@ -10,27 +10,22 @@ population: 30000
 order: 300
 ---
 
-KC Pest Experts provides local pest and wildlife service in **Raytown, MO** with response-focused scheduling and practical treatment planning.
+**Raytown, Missouri**, is in Jackson County. It sits between Kansas City, Missouri, and Independence. KC Pest Experts serves Raytown from Olathe, Kansas.
 
-Dense neighborhoods, mixed-use buildings, and older structures often see higher rodent and cockroach pressure if entry points are not controlled.
+Raytown has its own city government.
 
-For Raytown, we tailor service recommendations to property style, landscaping conditions, and seasonal pest activity patterns common in this area.
+## Raytown service links
 
-## Common service priorities in Raytown
+Use [rodent control](/pest-and-wildlife-services/rodent-pest-control-service/) for mice or rats, and [general pest control](/pest-and-wildlife-services/local-pest-control-experts/) for ants, spiders, or other household pests.
 
-- Rodent control and exclusion planning
-- Cockroach treatment in high-traffic structures
-- General pest service for ongoing prevention
-- Targeted follow-up to reduce rebound activity
+## Nearby city pages
 
-## Services most requested in Raytown
+- [Kansas City, MO](/service-areas/kansas-city-mo/)
+- [Independence, MO](/service-areas/independence-mo/)
 
-- [General Pest Control](/pest-and-wildlife-services/local-pest-control-experts)
-- [Rodent Control](/pest-and-wildlife-services/rodent-pest-control-service)
-- [Mosquito & Tick Control](/pest-and-wildlife-services/mosquitos-ticks-pest-control)
-- [Wildlife Control](/pest-and-wildlife-services/wildlife-control-services)
-- [Termite Control](/pest-and-wildlife-services/termite-control-service)
 
 ## Request service in Raytown
 
-If you are seeing active pest activity, hearing attic noise, or noticing signs of contamination, request service online or call **(913) 600-5247** for next steps.
+Call **(913) 600-5247** or [request service](/pest-control-service/#request-form) if you need help with pests or wildlife.
+
+See all [areas served](/pest-control-service-areas/) or read [about KC Pest Experts](/about-us/).

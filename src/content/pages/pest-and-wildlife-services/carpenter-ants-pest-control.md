@@ -2,7 +2,7 @@
 title: "Carpenter Ant Control | Kansas City, MO | KC Pest Experts"
 description: "Carpenter ant control services in the Kansas City metro area with inspection, source identification, and targeted treatment."
 previewImage: "/images/services/carpenter-ant.jpg"
-previewAlt: "Carpenter ant control service preview"
+previewAlt: "Close-up of a large black carpenter ant on a dark surface"
 navLabel: "Carpenter Ant Control"
 isService: true
 order: 80
@@ -21,3 +21,5 @@ Carpenter ants can damage framing, wall voids, and trim and may become as destru
 - Apply targeted treatment, including wall void applications when needed
 
 If you see large black ants indoors or around damp wood, request service quickly.
+
+Carpenter ants are not termites. For termite inspections, see [termite control](/pest-and-wildlife-services/termite-control-service/).

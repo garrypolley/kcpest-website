@@ -1,6 +1,6 @@
 ---
 title: "3 Signs of a Carpenter Bee Infestation"
-description: "When you realize you might be dealing with a bee infestation, it’s important to know when your home actually has carpenter bees in order to call pest control as ea..."
+description: "Signs that carpenter bees, not other bees, may be active in wood around a home."
 pubDate: 2023-02-23
 author: "KC Pest Experts"
 coverImage: "/images/blog/3-signs-of-a-carpenter-bee-infestation.webp"
